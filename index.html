@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Condomínio+</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- LOGIN -->
+<div id="auth" class="auth-container">
+    <div class="auth-card">
+        <h1>Condomínio Residencial Camaçari</h1>
+
+        <input id="loginEmail" placeholder="Email">
+        <input id="loginSenha" type="password" placeholder="Senha">
+
+        <button onclick="login()">Entrar</button>
+
+        <p>ou</p>
+
+        <input id="cadEmail" placeholder="Novo email">
+        <input id="cadSenha" type="password" placeholder="Senha">
+
+        <select id="cadTipo">
+            <option value="morador">Morador</option>
+            <option value="sindico">Síndico</option>
+        </select>
+
+        <button onclick="cadastrar()">Cadastrar</button>
+    </div>
+</div>
+
+<!-- APP -->
+<div id="app" style="display:none;">
+
+    <!-- HEADER -->
+    <header class="header">
+        <h2>Condomínio+</h2>
+        <span id="infoUser"></span>
+    </header>
+
+    <!-- FEED -->
+    <main id="avisos" class="feed"></main>
+
+    <!-- RESERVAS -->
+    <div id="reservas" class="feed" style="display:none;"></div>
+
+    <!-- ADMIN -->
+    <div id="admin" class="feed" style="display:none;"></div>
+
+    <!-- BOTÃO FLUTUANTE -->
+    <button id="fab" onclick="abrirCriar()">＋</button>
+
+    <!-- MENU -->
+    <nav class="navbar">
+        <button onclick="tela('avisos')">🏠</button>
+        <button onclick="tela('reservas')">📅</button>
+        <button id="adminBtn" onclick="tela('admin')">⚙️</button>
+        <button onclick="logout()">🚪</button>
+    </nav>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
